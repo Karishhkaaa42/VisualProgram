@@ -2,9 +2,9 @@ name: Typescript CI
 
 on:
     push:
-        branches: [ master, lab1, lab3, lab4, lab5, lab6 ]
+        branches: [ master, lab1, lab3, lab4, lab5, lab6, lab7 ]
     pull_request: 
-        branches: [ master, lab1, lab3, lab4, lab5, lab6 ]
+        branches: [ master, lab1, lab3, lab4, lab5, lab6, lab7 ]
 
 jobs:
     test:
@@ -12,7 +12,7 @@ jobs:
         
         strategy:
             matrix:
-                node-version: [18.x, 20.x]
+                node-version: [20.x, 22.x]
 
         steps:
             - name: Checkout repository
